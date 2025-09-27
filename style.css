@@ -1,0 +1,45 @@
+/* Import font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+:root{
+  --bg:#f3f6fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+}
+
+html,body{height:100%}
+body{
+  background:var(--bg);
+  font-family: 'Inter', system-ui, Arial, sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  color:#111827;
+  margin:0;
+  padding:0;
+}
+
+.card-auth{
+  max-width:480px;
+  margin:4rem auto;
+  background:var(--card);
+  padding:2rem;
+  border-radius:14px;
+  box-shadow:0 6px 20px rgba(30,40,80,.06);
+}
+
+footer{
+  margin-top:3rem;
+  text-align:center;
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+/* Form tweaks */
+.form-label{font-weight:600; color:#111827}
+.btn-primary{border-radius:10px; padding:.7rem 1rem}
+
+/* Responsive */
+@media (max-width:576px){
+  .card-auth{margin:2rem 1rem; padding:1.25rem}
+  h2{font-size:1.25rem}
+}
